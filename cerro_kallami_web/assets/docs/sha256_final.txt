@@ -1,6 +1,0 @@
-Archivo final: Cerro_Kallami_MasAnimado_SinVoz_v3.mp4
-Duración: 111 segundos (1:51)
-SHA-256: 01545b8b04dda75af1e7374891493d49f7db7e451a818a0ae4819127bb1bfe21
-
-Utilidad:
-El hash SHA-256 funciona como una huella digital del archivo. Si el video se modifica, aunque sea mínimamente, el valor SHA-256 cambiará. Comparar el hash calculado con este valor permite verificar la integridad del video y detectar alteraciones posteriores.
