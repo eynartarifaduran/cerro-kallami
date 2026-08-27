@@ -1,0 +1,21 @@
+CÓMO ABRIR / PUBLICAR LA PÁGINA
+
+1. Para verla localmente:
+   - Descomprime la carpeta.
+   - Abre index.html con Chrome, Edge o Firefox.
+
+2. Para publicarla:
+   - Sube TODO el contenido de esta carpeta a un hosting estático.
+   - Opciones comunes: GitHub Pages, Netlify o Vercel.
+   - Mantén la estructura de carpetas, especialmente assets/video y assets/img.
+
+3. Antes de entregar:
+   - Completa los nombres de integrantes, docente y materia en la sección Créditos.
+   - No modifiques el video sin recalcular su SHA-256, porque el hash dejaría de coincidir.
+
+VIDEO FINAL
+Cerro_Kallami_MasAnimado_SinVoz_v3.mp4
+Duración: 1:51
+
+SHA-256
+01545b8b04dda75af1e7374891493d49f7db7e451a818a0ae4819127bb1bfe21
