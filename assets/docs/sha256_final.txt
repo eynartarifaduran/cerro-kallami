@@ -1,0 +1,9 @@
+VIDEO PUBLICADO EN LA PÁGINA WEB
+Archivo: Cerro_Kallami_Final_Sin_Subtitulos_WEB.mp4
+SHA-256: e64ab078ae29c714f750b7fab320ece8627bfc43b079ffb62b58da6cc87f1591
+
+VIDEO ORIGINAL SELECCIONADO
+Archivo: Cerro_Kallami_Final_Sin_Subtitulos.mp4
+SHA-256: b4bc446489b92377bd62d3fb0460d3275ee13f1fd91cd4d10f53c06843f91b7c
+
+Nota: el video web es una recompresión del video final seleccionado para que GitHub permita subirlo desde el navegador. La recompresión cambia los bytes del archivo, por eso su SHA-256 es distinto aunque el contenido audiovisual sea el mismo.
