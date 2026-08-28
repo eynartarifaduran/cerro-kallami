@@ -1,0 +1,18 @@
+PROMPT RELEVANTE DEL PROCESO DE IA
+
+Mantener exactamente a los mismos dos personajes, sus rostros, ropa y apariencia.
+
+Los dos hombres permanecen frente al enorme Cerro Kallami. Se detienen completamente después de caminar y contemplan la montaña en silencio. El hombre aymara observa con respeto y serenidad. El extranjero levanta ligeramente la mirada, impresionado por la enorme montaña.
+
+La cámara se aleja lentamente para revelar la escala monumental del Cerro Kallami. El viento mueve suavemente sus prendas y la niebla cruza lentamente el valle.
+
+No hacer que aparezca ningún cántaro. El cerro todavía debe permanecer completamente cerrado. Sin tecnología, personas adicionales, texto, monstruos o deformaciones.
+
+ERROR DETECTADO EN EL PRIMER INTENTO:
+La imagen usada como referencia mostraba al hombre aymara solo y con el cántaro antes de tiempo, y eliminaba al extranjero. La página de imagen-a-video se guiaba principalmente por la imagen, por lo que el prompt no podía corregir completamente ese error.
+
+CORRECCIÓN:
+Se generaron imágenes nuevas y correlacionadas, una por clip, definiendo exactamente el estado narrativo de cada escena: personajes presentes, objetos permitidos, cerro abierto/cerrado y continuidad de vestimenta.
+
+RESULTADO MEJORADO:
+Los dos personajes aparecen juntos antes de ingresar al cerro, sin cántaro prematuro, manteniendo una progresión visual coherente.

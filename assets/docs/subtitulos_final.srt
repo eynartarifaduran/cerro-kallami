@@ -1,0 +1,83 @@
+1
+00:00:00,700 --> 00:00:03,700
+Sobre el Cerro Kallami. Relato oral y reinterpretación desde Seguridad de la Información.
+
+2
+00:00:04,200 --> 00:00:09,300
+En Pucarani se cuenta que el Cerro Kallami guardaba abundante plata.
+
+3
+00:00:09,400 --> 00:00:14,500
+Un extranjero llegó acompañado de un hombre aymara y juntos se acercaron a la montaña.
+
+4
+00:00:14,600 --> 00:00:19,500
+Frente a ellos, el cerro se abrió y reveló una entrada hacia su interior.
+
+5
+00:00:19,600 --> 00:00:24,600
+Ambos entraron y avanzaron hasta lo más profundo del Cerro Kallami.
+
+6
+00:00:24,700 --> 00:00:29,500
+Allí encontraron cántaros llenos de plata.
+
+7
+00:00:29,600 --> 00:00:34,500
+El extranjero quedó fascinado por la riqueza y la codicia comenzó a dominarlo.
+
+8
+00:00:34,600 --> 00:00:39,400
+Entonces intentó ofrecer al hombre aymara como pago a cambio de la plata.
+
+9
+00:00:39,500 --> 00:00:45,400
+Pero el cerro lo rechazó: «Este hombre es mi nieto. Tú no me puedes dar a mi nieto».
+
+10
+00:00:45,500 --> 00:00:50,500
+Cerro Kallami entregó al hombre aymara la plata de uno de sus cántaros.
+
+11
+00:00:50,600 --> 00:00:56,500
+El hombre aymara se alejó. El extranjero, dominado por la ambición, decidió volver.
+
+12
+00:00:56,600 --> 00:01:01,500
+El extranjero regresó solo hacia la entrada del cerro.
+
+13
+00:01:01,600 --> 00:01:07,200
+De pronto, la montaña se cerró. El extranjero desapareció dentro del Cerro Kallami.
+
+14
+00:01:07,300 --> 00:01:13,000
+El hombre aymara salió con la plata. El cerro volvió a guardar silencio.
+
+15
+00:01:13,100 --> 00:01:17,600
+Pero el mismo problema puede aparecer hoy de otra forma.
+
+16
+00:01:17,700 --> 00:01:23,500
+En el mundo digital, la identidad de un usuario y su información son activos que deben protegerse.
+
+17
+00:01:23,600 --> 00:01:29,200
+Un atacante puede robar un usuario y una contraseña para suplantar a una persona legítima.
+
+18
+00:01:29,300 --> 00:01:35,000
+La consecuencia sería un acceso no autorizado, con riesgo de copiar, modificar o eliminar información.
+
+19
+00:01:35,100 --> 00:01:40,500
+Para evitarlo, la autenticación multifactor exige una segunda prueba de identidad.
+
+20
+00:01:40,600 --> 00:01:46,500
+Aunque la contraseña sea correcta, sin el segundo factor el atacante no puede continuar.
+
+21
+00:01:46,600 --> 00:01:50,500
+Antes y ahora, proteger lo valioso exige verificar identidad y autorización.

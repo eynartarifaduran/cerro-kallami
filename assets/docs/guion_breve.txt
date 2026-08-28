@@ -1,0 +1,25 @@
+GUION BREVE — SOBRE EL CERRO KALLAMI
+
+Estudiante: Eynar Aaron Tarifa Duran
+Mención: Seguridad de la Información
+
+Inicio:
+Dos hombres, uno aymara y otro extranjero, se aproximan al Cerro Kallami. El relato señala que el cerro guarda abundante plata.
+
+Desarrollo:
+El Cerro Kallami se abre y ambos ingresan. En su interior encuentran cántaros llenos de plata. La riqueza despierta la codicia del extranjero.
+
+Conflicto:
+El extranjero intenta entregar al hombre aymara como pago para obtener la plata.
+
+Clímax:
+El cerro rechaza el intercambio y reconoce al hombre aymara como “su nieto”.
+
+Desenlace:
+El hombre aymara recibe plata y sale. El extranjero vuelve a entrar dominado por la codicia; el cerro se cierra y él desaparece.
+
+Reinterpretación desde Seguridad:
+En un escenario digital, un atacante roba credenciales e intenta suplantar a un usuario legítimo. El activo es la identidad digital y la información protegida. La amenaza es la suplantación y el acceso indebido. La medida técnica es MFA junto con control de acceso.
+
+Conclusión:
+Antes y ahora, proteger lo valioso exige reconocer la identidad legítima y limitar el acceso a quien realmente está autorizado.

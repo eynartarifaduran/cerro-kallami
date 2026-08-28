@@ -1,0 +1,24 @@
+SUBIR A GITHUB — VERSIÓN FINAL CORREGIDA
+
+Esta carpeta contiene TODO lo necesario para la página pública:
+- index.html
+- styles.css
+- script.js
+- assets/img/
+- assets/video/
+- assets/docs/
+
+Cómo subir:
+1. Entra a la carpeta SUBIR_A_GITHUB.
+2. Selecciona todo su contenido (NO la carpeta externa).
+3. Arrástralo a la raíz del repositorio cerro-kallami.
+4. Haz Commit changes.
+5. Settings > Pages > Deploy from a branch > main > /root > Save.
+
+Video final:
+Cerro_Kallami_Final_CORREGIDO_Subtitulos_WEB.mp4
+Duración: 1 min 58 s
+SHA-256: 3d0aa2810eb19da14cf93fdd6804b3eeb460d79a5990e633e62428ef9f969052
+
+IMPORTANTE:
+Esta versión añade subtítulos al video para cumplir el requisito de subtítulos cuando existe narración o diálogo.

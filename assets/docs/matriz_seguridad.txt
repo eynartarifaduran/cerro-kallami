@@ -1,0 +1,19 @@
+MATRIZ DE SEGURIDAD
+
+ACTIVO:
+- Identidad digital del usuario autorizado.
+- Documentos, fotografías, audios y archivos protegidos.
+- Integridad de la información.
+
+AMENAZA:
+- Robo de usuario y contraseña.
+- Suplantación de identidad.
+- Acceso no autorizado.
+
+CONSECUENCIA:
+- Lectura, copia, exposición, modificación o eliminación de información.
+
+PROTECCIÓN:
+- Autenticación multifactor (MFA).
+- Control de acceso.
+- Verificación de integridad mediante SHA-256.

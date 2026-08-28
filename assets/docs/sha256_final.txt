@@ -1,0 +1,13 @@
+VERIFICACIÓN SHA-256
+
+VIDEO FINAL CORREGIDO Y PUBLICADO:
+Archivo: Cerro_Kallami_Final_CORREGIDO_Subtitulos_WEB.mp4
+Duración: 1 min 58 s
+SHA-256: 3d0aa2810eb19da14cf93fdd6804b3eeb460d79a5990e633e62428ef9f969052
+
+VIDEO ORIGINAL ELEGIDO ANTES DE AÑADIR SUBTÍTULOS:
+Archivo: Cerro_Kallami_Final_Sin_Subtitulos.mp4
+SHA-256: b4bc446489b92377bd62d3fb0460d3275ee13f1fd91cd4d10f53c06843f91b7c
+
+Utilidad:
+SHA-256 produce una huella digital del archivo. Si el archivo cambia, incluso mínimamente, el hash resultante será diferente. Sirve para comprobar integridad, es decir, detectar si el archivo fue alterado después de calcular la huella. El hash por sí solo no demuestra autoría ni identidad.

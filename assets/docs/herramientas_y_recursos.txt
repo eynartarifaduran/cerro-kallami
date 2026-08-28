@@ -1,0 +1,8 @@
+HERRAMIENTAS Y RECURSOS UTILIZADOS
+
+- ChatGPT: análisis del relato, guion, storyboard, Camino del Héroe, prompts, documentación y revisión iterativa.
+- Generación de imágenes por IA: creación de escenas visuales correlacionadas.
+- Herramienta web de imagen-a-video: animación de clips cortos a partir de imágenes de referencia.
+- FFmpeg: montaje, compresión, audio, subtítulos y verificación técnica del video.
+- GitHub Pages: publicación de la página web pública.
+- Fuente del relato: Archivo Oral de la Carrera de Literatura, UMSA.
